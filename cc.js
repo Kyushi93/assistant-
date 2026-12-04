@@ -8,7 +8,7 @@ window.CC_DATA = [
  ["2026-11-19","UE 2.3","Infectiologie","CC1","Mixte",""],
  ["2026-11-25","UE 5.6","PAO Lombo-pelvien","CC1","Oral","Mer. 25/11 : passage 11h26, convocation 11h11 · Groupe E (M. Pacaud) · binôme Justine Picard"],
  ["2026-12-01","UE 1.4","Biophysique & biomécanique","CC1 (exposé)","Oral",""],
- ["2026-12-04","UE 1.9","Digestif, endocrino & génito-urinaire","CC1","Mixte","CC à 15h45 (après le CM 14h-15h30)"],
+ ["2026-12-04","UE 1.9","Digestif, endocrino & génito-urinaire","CC1","Mixte","CC à 15h45 (après le CM 14h-15h30) – salle Sutherland, place 183 rangée K"],
  ["2026-12-09","UE 1.7","Anat. & physio SMS","CC1 (2e passage)","QCM","Seulement si tu n'es pas passé le 18/11"],
  ["2026-12-10","UE 1.8","Anat. & physio cardio-respi","CC1","Mixte","Les 2 sessions (27/11 et 07/12) regroupées le jeu. 10/12 pendant le CM de 1.2 (N. Ollivier)","Déplacé (avant le 27/11)"],
  ["2026-12-14","UE 1.2","Hématologie & immunologie","CC1","QCM",""],
