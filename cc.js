@@ -14,6 +14,7 @@ window.CC_DATA = [
  ["2026-12-14","UE 1.2","Hématologie & immunologie","CC1","QCM",""],
  ["2026-12-15","UE 2.5","Sémiologie musculo-squelettique","CC1","QCM",""],
  ["2026-12-17","UE 5.9","PAO Cervico-céphalique","CC1","Oral","17/12 ou 18/12 selon ton groupe"],
+ ["2027-01-01","UE 1.4","Biophysique & biomécanique","CC1 (QCM Theia)","QCM","En ligne sur Theia, 24 questions, 1 h une fois ouvert ; dispo dès le 12/12, à faire avant le 02/01 (code d'accès dans l'annonce Classroom)"],
  ["2027-01-06","UE 1.7","Anat. & physio SMS","CC2","Mixte",""],
  ["2027-01-08","UE 1.9","Digestif, endocrino & génito-urinaire","CC2","QCM",""],
  ["2027-01-12","UE 2.6","Sémio cardio-vasc. & pneumo","CC1","QCM",""],
