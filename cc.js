@@ -13,7 +13,7 @@ window.CC_DATA = [
  ["2026-12-10","UE 1.8","Anat. & physio cardio-respi","CC1","Mixte","Jeu. 10/12 à 12h15, salle Sutherland, place 83 (rangée E) — sessions 27/11 et 07/12 regroupées","Déplacé (avant le 27/11)"],
  ["2026-12-14","UE 1.2","Hématologie & immunologie","CC1","QCM",""],
  ["2026-12-15","UE 2.5","Sémiologie musculo-squelettique","CC1","QCM","Mar. 15/12 à 9h45, salle Still, place 95 (rangée F)"],
- ["2026-12-17","UE 5.9","PAO Cervico-céphalique","CC1","Oral","17/12 ou 18/12 selon ton groupe"],
+ ["2026-12-17","UE 5.9","PAO Cervico-céphalique","CC1","Oral","Jeu. 17/12 à 16h07 (arriver à 15h52), groupe E (M. Lion), passage n°8, binôme : Justine Picard (tu es patient puis praticien)"],
  ["2027-01-01","UE 1.4","Biophysique & biomécanique","CC1 (QCM Theia)","QCM","En ligne sur Theia, 24 questions, 1 h une fois ouvert ; dispo dès le 12/12, à faire avant le 02/01 (code d'accès dans l'annonce Classroom)"],
  ["2027-01-06","UE 1.7","Anat. & physio SMS","CC2","Mixte",""],
  ["2027-01-08","UE 1.9","Digestif, endocrino & génito-urinaire","CC2","QCM",""],
