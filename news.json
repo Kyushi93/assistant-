@@ -1,13 +1,5 @@
 [
  {
-  "id": "2026-11-21-veille",
-  "date": "2026-11-21",
-  "type": "info",
-  "title": "Veille des mails activée",
-  "body": "Je vérifie tes mails de l'école à 7h, 12h et 18h et je mets l'app à jour.",
-  "source": "Claude"
- },
- {
   "id": "1a20cc612555d31b",
   "date": "2026-11-24",
   "type": "course",
@@ -342,5 +334,13 @@
   "title": "Exposés UE 1.2 : tu es dans le groupe 6",
   "body": "Lou Verriez a envoyé à M. Ollivier la composition du groupe E : groupe 6 avec Zyad Karaterki et Mathias Carotine ; le sujet d'examen sera attribué ensuite.",
   "source": "Mail de Lou Verriez"
+ },
+ {
+  "id": "1a29d1fe643a8c39",
+  "date": "2026-12-22",
+  "type": "result",
+  "title": "UE 5.9 Cervico-céphalique (CC1) : 17,89/20",
+  "body": "Commentaire de M. Lion : attention à ta mise en tension qui entraîne des macro-mouvements de la tête. Interrogatoire et mise en tension (tests) non acquis.",
+  "source": "Mail de Ludovic Sausse"
  }
 ]
