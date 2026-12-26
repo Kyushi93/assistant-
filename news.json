@@ -1,37 +1,5 @@
 [
  {
-  "id": "1a20cc612555d31b",
-  "date": "2026-11-24",
-  "type": "course",
-  "title": "Support du CM de biomécanique sur Classroom",
-  "body": "Document à compléter pendant le CM de cet après-midi (UE 1.4) : télécharge-le sur Classroom avant le cours.",
-  "source": "Mail de Xuan Maxel (Classroom)"
- },
- {
-  "id": "1a20deb027e494e6",
-  "date": "2026-11-24",
-  "type": "info",
-  "title": "Clinique vacances de Noël : inscription avant le 30/11",
-  "body": "70 h d'observation obligatoires en P2 : si tu as des heures à rattraper, remplis le formulaire (https://forms.gle/wZDJhCCo1bV2EaiW9) avant le lundi 30 novembre inclus, places limitées.",
-  "source": "Mail de Lauren Buleux"
- },
- {
-  "id": "1a20ea1bc7dd56bd",
-  "date": "2026-11-24",
-  "type": "course",
-  "title": "Sémiologie : 1er CM le 17/12, apporte un stéthoscope",
-  "body": "Premier CM de sémiologie (Domaine 2) le 17 décembre : si possible fais-toi prêter un stéthoscope pour écouter les sons pulmonaires.",
-  "source": "Mail de Sébastien Boukobza (Classroom)"
- },
- {
-  "id": "1a211d9428226038",
-  "date": "2026-11-25",
-  "type": "course",
-  "title": "PAO : support du CM du lundi 23/11 sur Classroom",
-  "body": "Clément Gren a mis en ligne le CM de PAO (Domaine 5) du 23/11 : récupère-le sur Classroom pour tes révisions.",
-  "source": "Mail de Clément Gren (Classroom)"
- },
- {
   "id": "1a2195b543b5c084",
   "date": "2026-11-26",
   "type": "info",
@@ -342,5 +310,37 @@
   "title": "UE 5.9 Cervico-céphalique (CC1) : 17,89/20",
   "body": "Commentaire de M. Lion : attention à ta mise en tension qui entraîne des macro-mouvements de la tête. Interrogatoire et mise en tension (tests) non acquis.",
   "source": "Mail de Ludovic Sausse"
+ },
+ {
+  "id": "1a2b16b60d3daa2e",
+  "date": "2026-12-26",
+  "type": "info",
+  "title": "Exposé UE 1.2 : ton sujet est le lupus",
+  "body": "Groupe E n°6 avec Zyad Karaterki et Mathias Carotine : Lupus érythémateux disséminé ; écris à M. Ollivier si la répartition est erronée.",
+  "source": "Mail de Nicolas Ollivier (Classroom)"
+ },
+ {
+  "id": "1a2b17398985ae9b",
+  "date": "2026-12-26",
+  "type": "new",
+  "title": "Oral de l'exposé UE 1.2 le lundi 08/03",
+  "body": "6 min de présentation + 4 min de questions, sans aucune note ; note finale = écrit (0,5) + PPT (0,5) + oral individuel (2). Indique l'usage de l'IA sur tes documents (1 ligne).",
+  "source": "Mail de Nicolas Ollivier (Classroom)"
+ },
+ {
+  "id": "1a2b175289f63490",
+  "date": "2026-12-26",
+  "type": "new",
+  "title": "Écrit de l'exposé UE 1.2 à rendre avant le 14/02",
+  "body": "1 page recto-verso en PDF sur Classroom avant le 14/02 à 23h59 (police 12, marges 2 cm, titre en 18, justifié, 3-4 articles scientifiques) ; un rendu par groupe, tout retard sanctionné.",
+  "source": "Mail de Nicolas Ollivier (Classroom)"
+ },
+ {
+  "id": "1a2b176e10ab64b2",
+  "date": "2026-12-26",
+  "type": "new",
+  "title": "PPT de l'exposé UE 1.2 à rendre avant le 24/02",
+  "body": "Google Slides sur le Classroom de ton groupe de TD avant le 24/02 à 23h59, nommé « Groupe E_Lupus érythémateux disséminé_grp 6_24-02-2027 » ; un rendu par groupe.",
+  "source": "Mail de Nicolas Ollivier (Classroom)"
  }
 ]
